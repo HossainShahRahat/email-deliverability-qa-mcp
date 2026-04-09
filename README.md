@@ -1,6 +1,7 @@
 # email-deliverability-qa-mcp
 
 [![MCPize](https://mcpize.com/badge/@mcpize/mcpize?type=hosted)](https://mcpize.com)
+[![Available on MCPize](https://img.shields.io/badge/MCPize-Available-blue)](https://mcpize.com/mcp/email-deliverability-qa-mcp)
 
 Local-first email deliverability and compliance QA: audit SPF/DKIM/DMARC, lint content, parse DMARC reports, and gate sends with policy checks.
 
@@ -12,6 +13,45 @@ npm run dev     # Start with hot reload
 ```
 
 Server runs at `http://localhost:8080/mcp`
+
+## Connect via MCPize
+
+```bash
+npx -y mcpize connect @shah.rahat.hossain.aiub/email-deliverability-qa-mcp --client claude
+```
+
+Or visit: https://mcpize.com/mcp/email-deliverability-qa-mcp
+
+### Per-client install commands
+
+```bash
+# Hosted endpoint
+# https://email-deliverability-qa-mcp.mcpize.run/mcp
+
+# Claude
+claude mcp add --transport http email-deliverability-qa-mcp https://email-deliverability-qa-mcp.mcpize.run/mcp
+
+# Cursor
+cursor mcp add email-deliverability-qa-mcp https://email-deliverability-qa-mcp.mcpize.run/mcp
+
+# Windsurf
+windsurf mcp add email-deliverability-qa-mcp https://email-deliverability-qa-mcp.mcpize.run/mcp
+
+# Cline
+cline mcp add email-deliverability-qa-mcp https://email-deliverability-qa-mcp.mcpize.run/mcp
+```
+
+### JSON config
+
+```json
+{
+  "mcpServers": {
+    "email-deliverability-qa-mcp": {
+      "url": "https://email-deliverability-qa-mcp.mcpize.run/mcp"
+    }
+  }
+}
+```
 
 ## Development
 
